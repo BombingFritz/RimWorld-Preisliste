@@ -91,6 +91,16 @@
                 </section>
 
                 <section>
+                    <h2>Dulli-Trupp 🤪</h2>
+                    <p>Etwas teurer als ein Killerkaninchen (gerade 360 Pfennig): Mit <code>$Dullitrupp</code> schickst du einen zufälligen Dulli-Trupp auf die Kolonie. Wer kommt, verraten wir nicht – das siehst du im Spiel. Gefährlich sind sie kaum, lästig schon. Andere machen 90 Sekunden lang mit <code>!joinraid</code> mit.</p>
+                </section>
+
+                <section>
+                    <h2>Gruß aus dem Chat 💌</h2>
+                    <p>Für 150 Pfennig grüßt du mit <code>$Gruß @Name</code> den Kolonisten eines anderen Zuschauers. Der freut sich einen Tag lang ein bisschen; jeder weitere Gruß verlängert die Freude um einen Tag. Am einfachsten mit <code>@</code> und dem Namen aus dem Chat – kleine Tippfehler sind kein Problem.</p>
+                </section>
+
+                <section>
                     <h2>Kolonisten</h2>
                     <ul>
                         <li><strong>Neu dazukommen:</strong> <code>!pawn</code> kauft dir einen zufälligen Kolonisten, der deinen Namen trägt – für etwa zwei Stunden Zuschauen. Damit die Kolonie nicht überläuft, kommt <strong>höchstens alle 30 Minuten</strong> ein neuer dazu, für alle zusammen.</li>
@@ -156,7 +166,10 @@
                             <tr><td><code>!joinqueue</code></td><td>anstellen, um einen vorhandenen Kolonisten zu übernehmen</td></tr>
                             <tr><td><code>!leave</code></td><td>deinen Kolonisten freigeben</td></tr>
                             <tr><td><code>$Killerkaninchen</code></td><td>Killerkaninchen mit deinem Namen auf die Kolonie hetzen</td></tr>
-                            <tr><td><code>!joinraid</code></td><td>bei einem Twitch-Raid oder Kaninchen-Angriff mitmachen</td></tr>
+                            <tr><td><code>$Dullitrupp</code></td><td>einen zufälligen Dulli-Trupp auf die Kolonie schicken</td></tr>
+                            <tr><td><code>$Gruß @Name</code></td><td>den Kolonisten eines anderen Zuschauers grüßen</td></tr>
+                            <tr><td><code>!lösegeld 50</code></td><td>Pfennig zum Lösegeld für einen entführten Kolonisten beisteuern</td></tr>
+                            <tr><td><code>!joinraid</code></td><td>bei einem Twitch-Raid, Kaninchen-Angriff oder Dulli-Trupp mitmachen</td></tr>
                             <tr><td><code>!privat</code></td><td>aus dem Spiel heraushalten (an und aus)</td></tr>
                         </tbody>
                     </table>
@@ -206,6 +219,36 @@
                         <li>90 Sekunden lang können andere mit <code>!joinraid</code> als weitere Kaninchen mitmachen; das kostet nichts.</li>
                         <li>Es greifen nur so viele an, wie die Kolonie gerade verkraftet. Wer kauft, ist immer dabei; unter den übrigen wird ausgelost.</li>
                         <li>Höchstens alle 20 Minuten ein Kaninchen-Angriff, immer nur einer gleichzeitig.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Dulli-Trupp</h2>
+                    <ul>
+                        <li>Kaufen mit <code>$Dullitrupp</code> für etwas mehr als ein Killerkaninchen (gerade 360 Pfennig). Es greift ein Angriff eines zufälligen Dulli-Trupps an; wer genau, erklärt das Spiel, wenn sie da sind.</li>
+                        <li>90 Sekunden lang können andere mit <code>!joinraid</code> mitmachen. Wie viele kommen, hängt davon ab, was die Kolonie gerade verkraftet; wer kauft, ist immer dabei.</li>
+                        <li>Höchstens alle 20 Minuten, nicht gleichzeitig mit einem Kaninchen-Angriff oder Twitch-Raid.</li>
+                        <li>Karma: kaufen <strong>−10</strong>, mitmachen <strong>−5</strong>.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Entführung und Lösegeld</h2>
+                    <ul>
+                        <li>Manche Angreifer wollen nicht kämpfen, sondern etwas mitnehmen: Vorräte, Tiere – oder Kolonisten. Twitch-Raids versuchen immer, jemanden zu entführen.</li>
+                        <li>Wird ein Kolonist verschleppt, heißt er „Der entführte …“, und die Entführer verlangen Lösegeld (je nach Kolonist 300 bis 1200 Pfennig).</li>
+                        <li>Mit <code>!lösegeld 50</code> legt ihr zusammen, 10 Minuten lang. Es wird nie mehr abgebucht, als noch fehlt; <code>!lösegeld</code> ohne Zahl zeigt, wie viel fehlt.</li>
+                        <li>Kommt genug zusammen, kehrt der Kolonist zurück – nicht immer ganz unverändert. Sonst bleibt er bei den Entführern, und alle bekommen ihre Pfennig zurück.</li>
+                        <li>Karma: Jeder Beitrag zählt wie ein guter Einkauf für die Kolonie.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Gruß aus dem Chat</h2>
+                    <ul>
+                        <li><code>$Gruß @Name</code> für 150 Pfennig: Der Kolonist eines anderen Zuschauers bekommt einen Tag lang +3 Stimmung („Gruß von …“). Jeder weitere Gruß verlängert um einen Tag.</li>
+                        <li>Nur Kolonisten anderer Zuschauer, nicht der eigene. Der Name darf leicht falsch geschrieben sein; passen mehrere, wird nichts gekauft und du bekommst die Auswahl.</li>
+                        <li>Karma: <strong>+1</strong>.</li>
                     </ul>
                 </section>
 
