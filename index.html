@@ -51,8 +51,8 @@
                         <li>Schreib im Chat, während RimWorld läuft – dann sammelst du <strong>Pfennig</strong>.</li>
                         <li><strong>Kaufen:</strong> <code>$Dosenbrot</code>, <code>$Kartoffeln 10</code> … – der ganze Laden steht unten.</li>
                         <li><strong>Mitspielen:</strong> <code>!pawn</code> für einen neuen Kolonisten oder <code>!joinqueue</code>, um einen vorhandenen zu übernehmen.</li>
-                        <li><strong>Ärgern und Freuen:</strong> <code>$Killerkaninchen</code>, <code>$Dullitrupp</code>, <code>$Gruß @Name</code> – und bei Angriffen mit <code>!joinraid</code> mitmachen.</li>
-                        <li><strong>Antworten kommen im Spiel</strong> (Einblendung oben links im Stream), nicht im Chat. So bleibt der Chat frei.</li>
+                        <li><strong>Ärgern und Freuen:</strong> <code>$Killerkaninchen</code>, <code>$Dullitrupp</code>, <code>$Gruß @Name</code>, <code>$Grrr</code> – und bei Angriffen mit <code>!joinraid</code> mitmachen. Der Bot lädt im Chat dazu ein.</li>
+                        <li><strong>Antworten kommen im Spiel</strong> (Einblendung oben links im Stream), nicht im Chat. So bleibt der Chat frei. Nur Einladungen zu Angriffen, Dulli-Gewinner und Verwarnungen schreibt der Bot in den Chat.</li>
                         <li>Mehr Befehle gibt es nicht – alles andere wird ignoriert. Die ganze Liste steht unter <em>Allgemeine Regeln</em>.</li>
                     </ul>
                 </section>
@@ -73,27 +73,32 @@
                     <table class="items-table guide-table">
                         <thead><tr><th>Ware</th><th>So kaufst du</th><th>Höchstens je Kauf</th></tr></thead>
                         <tbody>
-                            <tr><td>Dosenbrot</td><td><code>$Dosenbrot</code></td><td>3</td></tr>
-                            <tr><td>Rausch</td><td><code>$Rausch</code></td><td>2</td></tr>
-                            <tr><td>Ei</td><td><code>$Ei 6</code></td><td>12</td></tr>
-                            <tr><td>Kartoffeln</td><td><code>$Kartoffeln 10</code></td><td>30</td></tr>
-                            <tr><td>Flausch</td><td><code>$Flausch 10</code></td><td>25</td></tr>
+                            <tr><td>Dosenbrot</td><td><code>$Dosenbrot</code></td><td>13</td></tr>
+                            <tr><td>Rausch</td><td><code>$Rausch</code></td><td>75</td></tr>
+                            <tr><td>Ei</td><td><code>$Ei 6</code></td><td>38</td></tr>
+                            <tr><td>Kartoffeln</td><td><code>$Kartoffeln 10</code></td><td>38</td></tr>
+                            <tr><td>Flausch</td><td><code>$Flausch 10</code></td><td>50</td></tr>
                             <tr><td>Holz</td><td><code>$Holz 20</code></td><td>50</td></tr>
-                            <tr><td>Schoki</td><td><code>$Schoki</code></td><td>5</td></tr>
-                            <tr><td>Hausmittel</td><td><code>$Hausmittel</code></td><td>3</td></tr>
+                            <tr><td>Schoki</td><td><code>$Schoki</code></td><td>38</td></tr>
+                            <tr><td>Hausmittel</td><td><code>$Hausmittel</code></td><td>13</td></tr>
                         </tbody>
                     </table>
-                    <p>Die Zahl am Ende ist die Menge; ohne Zahl kaufst du eins. Preise: Reiter <em>Laden</em>. Ein Dosenbrot kostet knapp eine halbe Stunde Zuschauen. Nach jedem Kauf siehst du dein Guthaben in der Einblendung – auch wenn es nicht gereicht hat.</p>
+                    <p>Die Zahl am Ende ist die Menge; ohne Zahl kaufst du eins. Bestellst du mehr als erlaubt, bekommst und bezahlst du nur die Höchstmenge. Preise: Reiter <em>Laden</em>. Ein Dosenbrot kostet knapp eine halbe Stunde Zuschauen. Nach jedem Kauf siehst du dein Guthaben in der Einblendung – auch wenn es nicht gereicht hat.</p>
                 </section>
 
                 <section>
                     <h2>Killerkaninchen 🐇</h2>
-                    <p>Für die Hälfte eines neuen Kolonisten (gerade 300 Pfennig, etwa eine Stunde Zuschauen) hetzt du mit <code>$Killerkaninchen</code> ein Kaninchen mit deinem Namen auf die Kolonie. Die anderen haben 90 Sekunden Zeit, mit <code>!joinraid</code> als weitere Kaninchen mitzumachen. Wie viele angreifen, hängt davon ab, was die Kolonie gerade aushält – du bist immer dabei. Höchstens alle 20 Minuten.</p>
+                    <p>Für gerade 240 Pfennig (eine gute Dreiviertelstunde Zuschauen) hetzt du mit <code>$Killerkaninchen</code> ein Kaninchen mit deinem Namen auf die Kolonie. Der Bot lädt im Chat ein: Die anderen haben 45 Sekunden Zeit, mit <code>!joinraid</code> als weitere Kaninchen mitzumachen. Wie viele angreifen, hängt davon ab, was die Kolonie gerade aushält – du bist immer dabei. Höchstens alle 20 Minuten.</p>
                 </section>
 
                 <section>
                     <h2>Dulli-Trupp 🤪</h2>
-                    <p>Etwas teurer als ein Killerkaninchen (gerade 360 Pfennig): Mit <code>$Dullitrupp</code> schickst du einen zufälligen Dulli-Trupp auf die Kolonie. Wer kommt, verraten wir nicht – das siehst du im Spiel. Gefährlich sind sie kaum, lästig schon. Andere machen 90 Sekunden lang mit <code>!joinraid</code> mit.</p>
+                    <p>Für gerade 450 Pfennig (etwa anderthalb Stunden Zuschauen) schickst du mit <code>$Dullitrupp</code> einen zufälligen Dulli-Trupp auf die Kolonie. Wer kommt, verrät der Bot beim Kauf im Chat. Manche sind nur lästig, andere gefährlich. Andere machen 60 Sekunden lang mit <code>!joinraid</code> mit. <strong>Belohnung:</strong> Bringt deine Figur Beute von der Karte, bekommst du <strong>600 Pfennig</strong>, als Käufer und Anführer <strong>900</strong>.</p>
+                </section>
+
+                <section>
+                    <h2>Kriegsschrei 😤</h2>
+                    <p>Mit <code>$Grrr</code> (gern mit mehr „r“) lässt du für 50 Pfennig deine Figur hörbar losschreien. Jede Figur hat ihre eigene Stimme. Du brauchst dafür einen Kolonisten oder greifst gerade selbst an, zum Beispiel als Kaninchen oder Dulli. Höchstens alle 10 Minuten.</p>
                 </section>
 
                 <section>
@@ -152,7 +157,7 @@
                     <h2>Wann es läuft</h2>
                     <ul>
                         <li>Nur solange im Stream die Kategorie <strong>RimWorld</strong> läuft. Sonst nimmt das Spiel keine Befehle an und es gibt keine Pfennig.</li>
-                        <li>Antworten kommen als Einblendung im Spiel, nicht im Chat.</li>
+                        <li>Antworten kommen als Einblendung im Spiel, nicht im Chat. Ausnahmen: Einladungen zu Angriffen, die Gewinner beim Dulli-Trupp und Verwarnungen.</li>
                         <li>Moderatoren und der Streamer sind von Befehlsliste und Spamschutz ausgenommen.</li>
                     </ul>
                 </section>
@@ -169,6 +174,7 @@
                             <tr><td><code>$Killerkaninchen</code></td><td>Killerkaninchen mit deinem Namen auf die Kolonie hetzen</td></tr>
                             <tr><td><code>$Dullitrupp</code></td><td>einen zufälligen Dulli-Trupp auf die Kolonie schicken</td></tr>
                             <tr><td><code>$Gruß @Name</code></td><td>den Kolonisten eines anderen Zuschauers grüßen</td></tr>
+                            <tr><td><code>$Grrr</code></td><td>Kriegsschrei: deine Figur schreit hörbar (auch <code>$Kriegsschrei</code>)</td></tr>
                             <tr><td><code>!lösegeld 50</code></td><td>Pfennig zum Lösegeld für einen entführten Kolonisten beisteuern</td></tr>
                             <tr><td><code>!joinraid</code></td><td>bei einem Twitch-Raid, Kaninchen-Angriff oder Dulli-Trupp mitmachen</td></tr>
                             <tr><td><code>!privat</code></td><td>aus dem Spiel heraushalten (an und aus)</td></tr>
@@ -216,8 +222,8 @@
                 <section>
                     <h2>Killerkaninchen</h2>
                     <ul>
-                        <li>Kaufen mit <code>$Killerkaninchen</code> für die Hälfte eines neuen Kolonisten. Das Kaninchen trägt deinen Namen und greift die Kolonie an.</li>
-                        <li>90 Sekunden lang können andere mit <code>!joinraid</code> als weitere Kaninchen mitmachen; das kostet nichts.</li>
+                        <li>Kaufen mit <code>$Killerkaninchen</code> für 40 % des Preises eines neuen Kolonisten (gerade 240 Pfennig). Das Kaninchen trägt deinen Namen und greift die Kolonie an.</li>
+                        <li>45 Sekunden lang können andere mit <code>!joinraid</code> als weitere Kaninchen mitmachen; das kostet keine Pfennig. Der Bot lädt im Chat dazu ein.</li>
                         <li>Es greifen nur so viele an, wie die Kolonie gerade verkraftet. Wer kauft, ist immer dabei; unter den übrigen wird ausgelost.</li>
                         <li>Höchstens alle 20 Minuten ein Kaninchen-Angriff, immer nur einer gleichzeitig.</li>
                     </ul>
@@ -226,8 +232,10 @@
                 <section>
                     <h2>Dulli-Trupp</h2>
                     <ul>
-                        <li>Kaufen mit <code>$Dullitrupp</code> für etwas mehr als ein Killerkaninchen (gerade 360 Pfennig). Es greift ein Angriff eines zufälligen Dulli-Trupps an; wer genau, erklärt das Spiel, wenn sie da sind.</li>
-                        <li>90 Sekunden lang können andere mit <code>!joinraid</code> mitmachen. Wie viele kommen, hängt davon ab, was die Kolonie gerade verkraftet; wer kauft, ist immer dabei.</li>
+                        <li>Kaufen mit <code>$Dullitrupp</code> für 75 % des Preises eines neuen Kolonisten (gerade 450 Pfennig). Es kommt ein zufälliger Dulli-Trupp. Welcher, sagt der Bot beim Kauf im Chat; was er vorhat, erklärt das Spiel.</li>
+                        <li>60 Sekunden lang können andere mit <code>!joinraid</code> mitmachen; kurz vor Schluss erinnert der Bot daran. Wie viele kommen, hängt davon ab, was die Kolonie gerade verkraftet; wer kauft, ist immer dabei.</li>
+                        <li><strong>Belohnung:</strong> Verlässt deine eigene Figur die Karte mit Beute, bekommst du <strong>600 Pfennig</strong>, als Käufer <strong>900</strong>. Was als Beute zählt, hängt vom Trupp ab. Die Gewinner nennt der Bot im Chat.</li>
+                        <li>Versperren Türen oder Wände den Weg zur Beute, brechen sie durch.</li>
                         <li>Höchstens alle 20 Minuten, nicht gleichzeitig mit einem Kaninchen-Angriff oder Twitch-Raid.</li>
                         <li>Karma: kaufen <strong>−10</strong>, mitmachen <strong>−5</strong>.</li>
                     </ul>
@@ -245,6 +253,17 @@
                 </section>
 
                 <section>
+                    <h2>Kriegsschrei</h2>
+                    <ul>
+                        <li><code>$Grrr</code> für 50 Pfennig, auch mit mehr „r“ oder als <code>$Kriegsschrei</code>.</li>
+                        <li>Es schreit deine Figur auf der Karte. Greifst du gerade selbst an (Kaninchen, Dulli-Trupp, Twitch-Raid), schreit dieser Angreifer, sonst dein Kolonist.</li>
+                        <li>Die Stimme passt zur Figur: Frauen und Kinder hoch, Männer tiefer, Alte und Weicheier leiser, Kaninchen sehr hoch.</li>
+                        <li>Je Person höchstens alle 10 Minuten. Bezahlt wird nur, wenn wirklich jemand schreit.</li>
+                        <li>Karma: keins. Es ist nur ein Schrei.</li>
+                    </ul>
+                </section>
+
+                <section>
                     <h2>Gruß aus dem Chat</h2>
                     <ul>
                         <li><code>$Gruß @Name</code> für 150 Pfennig: Der Kolonist eines anderen Zuschauers bekommt einen Tag lang +3 Stimmung („Gruß von …“). Jeder weitere Gruß verlängert um einen Tag.</li>
@@ -258,7 +277,7 @@
                     <h2>Twitch-Raids</h2>
                     <ul>
                         <li>Raidet uns ein Kanal, landet eine Gruppe im Spiel. Der Anführer heißt wie der raidende Kanal.</li>
-                        <li>Mitkommen: <code>!joinraid</code>, solange das Beitrittsfenster offen ist (einige Minuten). Nur wer <code>!joinraid</code> schreibt, ist dabei.</li>
+                        <li>Mitkommen: <code>!joinraid</code>, solange das Beitrittsfenster offen ist (knapp drei Minuten). Der Bot lädt im Chat ein und nennt die Zeit. Nur wer <code>!joinraid</code> schreibt, ist dabei.</li>
                         <li>Es kämpfen nur so viele Raider, wie ein normaler Angriff dieser Stärke hätte; der raidende Kanal ist immer dabei.</li>
                         <li><strong>Raids kurz nacheinander:</strong> Kommt ein Raid weniger als 10 Minuten nach dem letzten Angriff, kommen die Raider friedlich zu Besuch. Unter 20 Minuten greifen sie mit halber Stärke an. Unter 30 Minuten stimmt der Chat ab: friedlich oder feindlich? Ohne klares Ergebnis gilt halbe Stärke.</li>
                         <li><strong>Der böse Zwilling:</strong> Hast du schon einen Kolonisten und machst trotzdem mit, kommst du als „Der böse &lt;dein Name&gt;“ – und dein Kolonist ist dein Feind.</li>
